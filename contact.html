@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact | North Star Bakery</title>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+<p>North Star Bakery</p>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Our Products</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="contact.html">Contact and Pre-orders</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h1>Contact and Pre-orders</h1>
+<section>
+<h2>Visit Our Bakery</h2>
+<p>Neighborhood shopping district (address to be confirmed).</p>
+<p>Tuesday to Sunday, 7 AM to 3 PM. Closed Monday.</p>
+</section>
+<section>
+<h2>Send a Request</h2>
+<form action="contact.html" id="request-form" method="post">
+<fieldset>
+<legend>Your contact information</legend>
+<p><label for="name">Name (required)</label>
+<input id="name" name="name" required="" type="text"/></p>
+<p><label for="email">Email (required)</label>
+<input id="email" name="email" required="" type="email"/></p>
+</fieldset>
+<fieldset>
+<legend>Request details</legend>
+<p><label for="request">Request type (required)</label>
+<select id="request" name="request" required="">
+<option value="">Choose a request type</option>
+<option value="preorder">Pre-order</option>
+<option value="question">General question</option>
+</select></p>
+<p><label for="pickup">Pickup date (if pre-ordering)</label>
+<input id="pickup" name="pickup" type="date"/></p>
+<p><label for="details">Item or question details (required)</label>
+<textarea id="details" name="details" required=""></textarea></p>
+<p><label for="allergy">Allergy notes (optional)</label>
+<textarea id="allergy" name="allergy"></textarea></p>
+</fieldset>
+<button type="submit">Review request</button>
+<p>Demo only: requests are not sent. Only request type and pickup date are saved on this device.</p><button id="save" type="button">Save draft</button> <button id="clear" type="button">Clear draft</button><p id="status" role="status"></p></form>
+</section>
+</main>
+<footer>
+<p>North Star Bakery | Freshly baked for our community.</p>
+</footer>
+<script defer="True" src="script.js"></script></body>
+</html>

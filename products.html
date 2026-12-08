@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Products | North Star Bakery</title>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+<p>North Star Bakery</p>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Our Products</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="contact.html">Contact and Pre-orders</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h1>Our Products</h1><p><label for="filter">Show products</label><select id="filter"><option value="all">All products</option><option value="breads">Breads</option><option value="pastries">Pastries</option><option value="cakes">Cakes</option></select></p><p id="filter-status" role="status"></p>
+<section data-category="breads">
+<h2>Breads</h2>
+<p>Fresh loaves for sandwiches and family meals: $5 - $9.</p>
+<img alt="Freshly baked bread" onerror="this.onerror=null;this.src='asset/image/media-placeholder.svg'" src="asset/image/bakery-bread_c.png"/>
+<figure>
+<img alt="Our Signature Loaf" onerror="this.onerror=null;this.src='asset/image/media-placeholder.svg'" src="asset/image/bakery-signature-loaf_c.png"/>
+<figcaption>Signature Loaf, our featured bread.</figcaption>
+</figure>
+</section>
+<section data-category="pastries">
+<h2>Pastries</h2>
+<p>Croissants and sweet pastries: $3 - $6 each.</p>
+<img alt="Freshly baked bread" onerror="this.onerror=null;this.src='asset/image/media-placeholder.svg'" src="asset/image/bakery-bread_c.png"/>
+</section>
+<section data-category="cakes">
+<h2>Cakes</h2>
+<p>Cakes for birthdays and gatherings: $25 - $45.</p>
+<img alt="Freshly baked bread" onerror="this.onerror=null;this.src='asset/image/media-placeholder.svg'" src="asset/image/bakery-bread_c.png"/>
+</section>
+<p>Prices are estimates. Contact us to confirm availability.</p>
+<p><a href="contact.html">Request a pre-order</a></p>
+</main>
+<footer>
+<p>North Star Bakery | Freshly baked for our community.</p>
+</footer>
+<script defer="True" src="script.js"></script></body>
+</html>

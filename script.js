@@ -1,0 +1,7 @@
+const filter=document.querySelector('#filter');
+if(filter){function update(){let count=0;document.querySelectorAll('[data-category]').forEach(s=>{s.hidden=filter.value!=='all'&&s.dataset.category!==filter.value;if(!s.hidden)count++;});document.querySelector('#filter-status').textContent=count+' product categories shown';}filter.addEventListener('change',update);update();}
+const form=document.querySelector('#request-form');
+if(form){const key='bakery-draft', fields=['request','pickup'], status=document.querySelector('#status');try{const d=JSON.parse(localStorage.getItem(key)||'{}');fields.forEach(id=>{if(typeof d[id]==='string')document.getElementById(id).value=d[id];});}catch{status.textContent='Draft unavailable.';}
+document.querySelector('#save').onclick=()=>{try{localStorage.setItem(key,JSON.stringify(Object.fromEntries(fields.map(id=>[id,document.getElementById(id).value]))));status.textContent='Draft saved on this device.';}catch{status.textContent='Unable to save draft.';}};
+document.querySelector('#clear').onclick=()=>{try{localStorage.removeItem(key);fields.forEach(id=>document.getElementById(id).value='');status.textContent='Draft cleared.';}catch{status.textContent='Unable to clear draft.';}};
+form.onsubmit=e=>{e.preventDefault();status.textContent='Request validated. This demo does not send orders.';};}
