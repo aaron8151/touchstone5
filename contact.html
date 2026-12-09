@@ -32,22 +32,27 @@
 <fieldset>
 <legend>Your contact information</legend>
 <p><label for="name">Name (required)</label>
-<input id="name" name="name" required="" type="text"/></p>
+<input id="name" name="name" required="" type="text" aria-describedby="name-error"/>
+<small id="name-error" class="field-error" hidden></small></p>
 <p><label for="email">Email (required)</label>
-<input id="email" name="email" required="" type="email"/></p>
+<input id="email" name="email" required="" type="email" aria-describedby="email-error"/>
+<small id="email-error" class="field-error" hidden></small></p>
 </fieldset>
 <fieldset>
 <legend>Request details</legend>
 <p><label for="request">Request type (required)</label>
-<select id="request" name="request" required="">
+<select id="request" name="request" required="" aria-describedby="request-error">
 <option value="">Choose a request type</option>
 <option value="preorder">Pre-order</option>
 <option value="question">General question</option>
-</select></p>
+</select>
+<small id="request-error" class="field-error" hidden></small></p>
 <p><label for="pickup">Pickup date (if pre-ordering)</label>
-<input id="pickup" name="pickup" type="date"/></p>
+<input id="pickup" name="pickup" type="date" aria-describedby="pickup-error"/>
+<small id="pickup-error" class="field-error" hidden></small></p>
 <p><label for="details">Item or question details (required)</label>
-<textarea id="details" name="details" required=""></textarea></p>
+<textarea id="details" name="details" required="" aria-describedby="details-error"></textarea>
+<small id="details-error" class="field-error" hidden></small></p>
 <p><label for="allergy">Allergy notes (optional)</label>
 <textarea id="allergy" name="allergy"></textarea></p>
 </fieldset>
